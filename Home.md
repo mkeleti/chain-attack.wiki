@@ -1,6 +1,8 @@
 
 Welcome to the blockchain attack wiki.
 
+Go to [Sprints](Sprints) to learn about the roadmap of this project.
+
 Here is a list of useful resources:
 
 |Name|Link|Description|
