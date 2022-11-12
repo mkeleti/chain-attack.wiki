@@ -17,3 +17,5 @@ Here is a list of useful resources:
 |Socket.io Docs|[Link](https://socket.io)|Provides an easy way to set up an API Service|
 |Web3js Docs|[Link](https://docs.web3js.org)|Wrapper for API calls to Ethereum|
 |Ethereum StackExchange|[Link](https://ethereum.stackexchange.com)|Community that provides answers to many problems we face!|
+|Matterjs|[Link](https://brm.io/matter-js/)|Matterjs docs|
+|Animejs|[Link](https://animejs.com/documentation/#playPause)|Animejs Animation docs|
