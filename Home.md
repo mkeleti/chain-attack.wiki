@@ -12,3 +12,4 @@ Here is a list of useful resources:
 |Geth RPC API Docs|[Link](https://geth.ethereum.org/docs/rpc/server)|Subsection of Geth Docs dedicated to RPC API calls, used for interacting with geth remotely|
 |Dockerfile Reference|[Link](https://docs.docker.com/engine/reference/builder/)|All the specifications available for writing Dockerfiles, useful for containers|
 |Docker-Compose Reference|[Link](https://docs.docker.com/compose/compose-file/)|All the specifications available for docker-compose useful for orchestrating multiple containers simultaneously|
+|What is Docker?|[Link}(https://docs.docker.com)|For those who are entirely new to the concept of docker containers|
