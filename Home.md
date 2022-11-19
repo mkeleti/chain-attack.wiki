@@ -5,7 +5,9 @@ Welcome to the blockchain project!
 2. [Getting Started](Getting Started) - How to get started developing.
 3. [How to contribute](How to Contribute) - If you are new to this project.
 
+
 ---
+
 
 ## Resources
 
@@ -33,3 +35,19 @@ Welcome to the blockchain project!
 - [Mantine.dev](https://mantine.dev) - Frontend Framework used in project
 - [Matterjs](https://brm.io/matter-js/) - Matterjs docs
 - [Animejs](https://animejs.com/documentation/#playPause) - Animejs Animation docs
+
+
+--
+
+
+## Getting Started
+
+How to understand this project.
+
+### Concepts
+
+This project consists of Docker Containers orchestrated with a docker compose. 
+
+#### Geth Client Containers
+
+The Geth ([go-ethereum](https://github.com/ethereum/go-ethereum)) client is responsible for mining
