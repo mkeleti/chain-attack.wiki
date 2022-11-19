@@ -6,6 +6,10 @@ Welcome to the blockchain project!
 2. [Introduction](Introduction) - How to get started developing.
 3. [Resources](Resources) - Primary Documentation
 
+### Papers:
+
+- [On the Security and Performance of Proof of Work Blockchains](https://eprint.iacr.org/2016/555.pdf)
+
 
 
 
