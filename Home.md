@@ -33,9 +33,7 @@ Welcome to the blockchain project!
 
 ### Frontend
 
-|Name|Link|Description|
-|-|-|-|
-|Next.js Docs|[Link](https://nextjs.org/docs/getting-started)|Explains how next.js works at a base level|
-|Socket.io Docs|[Link](https://socket.io)|Provides an easy way to set up an API Service|
-|Matterjs|[Link](https://brm.io/matter-js/)|Matterjs docs|
+- [Next.js](https://nextjs.org/docs/getting-started) - Explains how next.js works at a base level|
+|Mantine.dev|[Link](https://mantine.dev) - Frontend Framework used in project|
+|Matterjs|[Link](https://brm.io/matter-js/) - Matterjs docs|
 |Animejs|[Link](https://animejs.com/documentation/#playPause)|Animejs Animation docs|
