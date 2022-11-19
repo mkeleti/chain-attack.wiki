@@ -5,6 +5,7 @@ Welcome to the blockchain project!
 2. [Getting Started](Getting Started) - How to get started developing.
 3. [How to contribute](How to Contribute) - If you are new to this project.
 
+---
 
 ## Resources
 
@@ -18,6 +19,7 @@ Welcome to the blockchain project!
 |Geth RPC API Docs|[Link](https://geth.ethereum.org/docs/rpc/server)|Subsection of Geth Docs dedicated to RPC API calls, used for interacting with geth remotely|
 |Web3js Docs|[Link](https://docs.web3js.org)|Javascript Wrapper for API calls to Ethereum|
 
+
 ### Docker
 
 |Name|Link|Description|
@@ -29,7 +31,7 @@ Welcome to the blockchain project!
 |Docker-Compose Reference|[Link](https://github.com/apocas/dockerode#readme)|All the specifications available for docker-compose useful for orchestrating multiple containers simultaneously|
 |Ethereum StackExchange|[Link](https://ethereum.stackexchange.com)|Community that provides answers to many problems we face!|
 
-## Frontend
+### Frontend
 
 |Name|Link|Description|
 |-|-|-|
