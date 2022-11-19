@@ -1,6 +1,8 @@
 Welcome to the blockchain project!
 (7 Minute Read)
 
+![BlockchainAttack.png](https://github.com/mkeleti/docker-eth-attack/blob/master/docs/BlockchainAttack.png)
+
 ## Table of Contents
 1. [Sprints](Sprints) - Rough Roadmap of project.
 2. [Introduction](Introduction) - How to get started developing.
