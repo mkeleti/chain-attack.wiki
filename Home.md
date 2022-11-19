@@ -16,7 +16,7 @@ Welcome to the blockchain project!
 
 ### Logs:
 
-> November 19th - Up to this point I have not done as much research as I should have been and I have been relying on prior knowledge. Going to change that from here on out and hopefully pace of development will improve. Emma, Alexis, and I are meeting to discuss our development roadmap tommorow.
+> November 19th - Up to this point I have not done as much research as I should have been and I have been relying on prior knowledge. Going to change that from here on out and hopefully pace of development will improve from here on out. Emma, Alexis, and I are meeting to discuss our development roadmap tommorow.
 
 
 
