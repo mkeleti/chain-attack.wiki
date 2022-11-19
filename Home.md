@@ -8,10 +8,15 @@ Welcome to the blockchain project!
 
 ### Papers:
 
+
 - [On the Security and Performance of Proof of Work Blockchains](https://eprint.iacr.org/2016/555.pdf)
 - [Proof of Stake attack and defense](https://ethereum.org/en/developers/docs/consensus-mechanisms/pos/attack-and-defense/)
 - [Timeliness detectors and 51% attack recovery in blockchains](https://ethresear.ch/t/timeliness-detectors-and-51-attack-recovery-in-blockchains/6925)
 
+
+### Notes
+
+> November 19th - Up to this point I have not done as much research as I should have been and I have been relying on prior knowledge. Going to change that from here on out and hopefully pace of development will improve.
 
 
 
