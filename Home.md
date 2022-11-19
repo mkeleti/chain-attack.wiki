@@ -3,9 +3,8 @@ Welcome to the blockchain project!
 
 ## Table of Contents
 1. [Sprints](Sprints) - Rough Roadmap of project.
-2. [Getting Started](Getting Started) - How to get started developing.
-3. [How to contribute](How to Contribute) - If you are new to this project.
-
+2. [Introduction](Introduction) - How to get started developing.
+3. [Resources](Resources) - Primary Documentation
 
 ---
 
