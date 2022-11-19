@@ -1,7 +1,7 @@
 
-Understanding the architectural choices behind this project.
 
-### Structure
+
+## Structure
 
 This project consists of Docker Containers orchestrated with a docker compose along with a website acting as a central interface for all controls. 
 
@@ -9,7 +9,7 @@ This project consists of Docker Containers orchestrated with a docker compose al
 - 4  [blockscout](https://blockscout.com/eth/mainnet/) clients
 - 1  [Next.js Website](https://nextjs.org)
 
-#### Geth Client Containers
+### Geth Client Containers
 
 The Geth ([go-ethereum](https://github.com/ethereum/go-ethereum)) client is responsible for all the primary functions of the ethereum blockchain. 
 
@@ -26,7 +26,7 @@ It consists of:
 - *rpcNode* - Communicates with block scout and website, sends transactions
 - *minerNode* - Validates blocks
 
-#### Blockscout
+### Blockscout
 
 Luckily, there was a well polished frontend dashboard published on docker hub. Once configured and properly connected things worked perfectly.
 
@@ -39,16 +39,13 @@ It consists of:
 - Blockscout
 - Smart Contract Verifier
 
-#### Website
+### Website
 
 The UI library [Mantine.dev](https://mantine.dev) allows you to quickly craft clean websites.
 
 Matterjs and animejs are the primary animation engines utilized for the front dashboard.
 
 Behind that we will have the necessary api calls through dockerode and web3js to perform the attacks and provide events from the frontend.
-
-
-
 
 
 
