@@ -8,7 +8,7 @@ Welcome to the blockchain project!
 2. [Introduction](Introduction) - How to get started developing.
 3. [Resources](Resources) - Primary Documentation
 
-### Papers:
+### Papers
 
 
 - [On the Security and Performance of Proof of Work Blockchains](https://eprint.iacr.org/2016/555.pdf)
@@ -16,7 +16,7 @@ Welcome to the blockchain project!
 - [Timeliness detectors and 51% attack recovery in blockchains](https://ethresear.ch/t/timeliness-detectors-and-51-attack-recovery-in-blockchains/6925)
 
 
-### Logs:
+### Logs
 
 > November 19th - Up to this point I have not done as much research as I should have been and I have been relying on prior knowledge. Going to change that from here on out and hopefully pace of development will improve from here on out. Emma, Alexis, and I are meeting to discuss our development roadmap tommorow.
 
