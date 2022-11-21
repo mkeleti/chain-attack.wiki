@@ -20,6 +20,8 @@ Welcome to the blockchain project!
 
 > November 19th - Up to this point I have not done as much research as I should have been and I have been relying on prior knowledge. Going to change that from here on out and hopefully pace of development will improve from here on out. Emma, Alexis, and I are meeting to discuss our development roadmap tommorow.
 
+> November 20th - Consulted with my friend @spigelli regarding deployment. Considering AWS EC2, but I am tabling that until our application is finalized. @aelxxs got started working on the visualization after I reimplemented websocket events. Good progress today!
+
 
 
 
