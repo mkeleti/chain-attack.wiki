@@ -18,10 +18,11 @@ Welcome to the blockchain project!
 
 ### Logs
 
-> November 19th - Up to this point I have not done as much research as I should have been and I have been relying on prior knowledge. Going to change that from here on out and hopefully pace of development will improve from here on out. Emma, Alexis, and I are meeting to discuss our development roadmap tommorow.
+> November 19 - Up to this point I have not done as much research as I should have been and I have been relying on prior knowledge. Going to change that from here on out and hopefully pace of development will improve from here on out. Emma, Alexis, and I are meeting to discuss our development roadmap tommorow.
 
-> November 20th - Consulted with my friend @spigelli regarding deployment. Considering AWS EC2, but I am tabling that until our application is finalized. @aelxxs got started working on the visualization after I reimplemented websocket events. Good progress today!
+> November 20 - Consulted with my friend @spigelli regarding deployment. Considering AWS EC2, but I am tabling that until our application is finalized. @aelxxs got started working on the visualization after I reimplemented websocket events. Good progress today!
 
+> November 21 - Today much progress was made on the frontend portion of the application. We decided against matter.js due to time constraints. Turns out that learning all the ins and outs of a 2D physics engine within a few weeks is a bit too much to ask, however we may implement it at a later point.
 
 
 
