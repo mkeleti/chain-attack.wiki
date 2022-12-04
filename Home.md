@@ -24,6 +24,7 @@ Welcome to the blockchain project!
 
 > November 21 - Today much progress was made on the frontend portion of the application. We decided against matter.js due to time constraints. Turns out that learning all the ins and outs of a 2D physics engine within a few weeks is a bit too much to ask, however we may implement it at a later point.
 
+> December 3 - Met with Emma & Alexis and finalized our figma design. About 20% done with the backend, hope to get it done this weekend so we can breeze through everything next week.
 
 
 
