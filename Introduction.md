@@ -47,6 +47,9 @@ Matterjs and animejs are the primary animation engines utilized for the front da
 
 Behind that we will have the necessary api calls through dockerode and web3js to perform the attacks and provide events from the frontend.
 
+### Figma Design
+
+![figma1.png](https://github.com/mkeleti/docker-eth-attack/blob/master/docs/figma1.png)
 
 
 
